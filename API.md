@@ -5,12 +5,19 @@ URL: apiNotification/AltaUsuario.php
 
 JSON Respuesta: 
 
-Get Canales
-IP: 192.168.1.126
-Method: GET
-URL: /firebase/ObtenerCanales.php
+------------------
 
-JSON Respuesta: 
+### Get Canales
+### IP: 
+192.168.1.126
+
+### Method:
+ GET
+
+### URL: 
+/firebase/ObtenerCanales.php
+
+### JSON Respuesta: 
 
 ```json
 [
