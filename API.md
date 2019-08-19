@@ -2,15 +2,17 @@
 ### IP: 
 192.168.1.124
 ### Method: 
-POST
-###URL: 
-apiNotification/AltaUsuario.php
+### POST
+URL: apiNotification/AltaUsuario.php
 
 ### JSON Recibido:
-
+```json{"usuario":"Maria12345","nombre":"Esteban","apellido":"Cartes","one_signal":"true","firebase":"true","token_onesignal":"vdanfvbajvavbfahjvbv","token_firebase":"fjdfbvhbvfdhjvhfv"}```
 
 ### JSON Respuesta: 
-
+```json{
+    "resultado": "true",
+    "id": 27
+}```
 ------------------
 
 ### Get Canales
