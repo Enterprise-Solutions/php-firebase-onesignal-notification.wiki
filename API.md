@@ -1,7 +1,7 @@
 ### Registro de Usuario
-IP: 192.168.1.124
-Method: POST
-URL: apiNotification/AltaUsuario.php
+### IP: 192.168.1.124
+### Method: POST
+###URL: apiNotification/AltaUsuario.php
 
 JSON Respuesta: 
 
