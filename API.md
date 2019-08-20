@@ -1,8 +1,11 @@
 ### Registro de Usuario
+
 ### IP: 
 192.168.1.124
+
 ### Method: 
-### POST
+POST
+
 URL: apiNotification/AltaUsuario.php
 
 ### JSON Recibido:
@@ -20,6 +23,7 @@ URL: apiNotification/AltaUsuario.php
 ------------------
 
 ### Get Canales
+
 ### IP: 
 192.168.1.126
 
@@ -58,10 +62,13 @@ URL: apiNotification/AltaUsuario.php
 --------------------
 
 ### Registro de Canales
+
 ### IP: 
 192.168.1.126
+
 ### Method: 
-### POST
+POST
+
 URL: /firebase/CrearCanales.php
 
 ### JSON Recibido:
@@ -79,11 +86,14 @@ URL: /firebase/CrearCanales.php
 
 --------------------
 
-### Obetener ID de Usuario y de Canales
+### Registro de ID Usuario y de Canales
+
 ### IP: 
 192.168.1.126
+
 ### Method: 
-### GET
+POST
+
 URL: /firebase/Usuario_x_Canales.php
 
 ### JSON Recibido:
