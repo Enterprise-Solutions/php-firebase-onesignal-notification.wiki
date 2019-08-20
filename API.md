@@ -76,3 +76,24 @@ URL: /firebase/CrearCanales.php
     "id": 36
 }
 ```
+
+--------------------
+
+### Obetener ID de Usuario y de Canales
+### IP: 
+192.168.1.126
+### Method: 
+### GET
+URL: /firebase/Usuario_x_Canales.php
+
+### JSON Recibido:
+```json
+{"usuario_id":int , "canal_id":int}
+```
+
+### JSON Respuesta: 
+```json
+{
+    "resultado": "OK"
+}
+```
