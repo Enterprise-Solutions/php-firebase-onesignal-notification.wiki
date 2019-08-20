@@ -55,3 +55,24 @@ URL: apiNotification/AltaUsuario.php
     }
 ]
 ```
+--------------------
+
+### Registro de Canales
+### IP: 
+192.168.1.126
+### Method: 
+### POST
+URL: /firebase/CrearCanales.php
+
+### JSON Recibido:
+```json
+{"nombre":string}
+```
+
+### JSON Respuesta: 
+```json
+{
+    "resultado": "El Canal fue creado exitosamente!",
+    "id": 36
+}
+```
