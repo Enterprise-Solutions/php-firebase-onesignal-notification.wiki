@@ -11,10 +11,12 @@ URL: apiNotification/AltaUsuario.php
 ```
 
 ### JSON Respuesta: 
+```json
 {
     "resultado": "true",
     "id": 27
 }
+```
 ------------------
 
 ### Get Canales
