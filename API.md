@@ -6,7 +6,9 @@
 URL: apiNotification/AltaUsuario.php
 
 ### JSON Recibido:
-```{"usuario":"Maria12345","nombre":"Esteban","apellido":"Cartes","one_signal":"true","firebase":"true","token_onesignal":"vdanfvbajvavbfahjvbv","token_firebase":"fjdfbvhbvfdhjvhfv"}```
+```json
+{"usuario":"Maria12345","nombre":"Esteban","apellido":"Cartes","one_signal":"true","firebase":"true","token_onesignal":"vdanfvbajvavbfahjvbv","token_firebase":"fjdfbvhbvfdhjvhfv"}
+```
 
 ### JSON Respuesta: 
 {
