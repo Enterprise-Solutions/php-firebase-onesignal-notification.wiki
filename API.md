@@ -14,10 +14,20 @@ URL: apiNotification/AltaUsuario.php
 ```
 
 ### JSON Respuesta: 
+Success
 ```json
 {
     "resultado": "true",
     "id": 27
+}
+```
+Error
+```json
+{
+    "resultado": [
+        "Usuario no válido",
+        "Nombre no válido"
+    ]
 }
 ```
 ------------------
