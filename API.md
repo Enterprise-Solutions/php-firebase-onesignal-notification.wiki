@@ -10,7 +10,7 @@ URL: apiNotification/AltaUsuario.php
 
 ### JSON Recibido:
 ```json
-{"usuario":string,"nombre":string,"apellido":string,"one_signal":boolean o "firebase":boolean,"token_onesignal":string o "token_firebase":string}
+{"usuario":string,"nombre":string,"apellido":string,"token":string,"origen":string}
 ```
 
 ### JSON Respuesta: 
