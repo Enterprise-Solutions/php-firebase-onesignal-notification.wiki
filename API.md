@@ -17,16 +17,16 @@ URL: apiNotification/AltaUsuario.php
 Success
 ```json
 {
-    "resultado": "true",
-    "id": 27
+    "id": 119,
+    "errors": []
 }
 ```
 Error
 ```json
 {
-    "resultado": [
-        "Usuario no válido",
-        "Nombre no válido"
+    "id": null,
+    "errors": [
+        "Apellido no válido"
     ]
 }
 ```
