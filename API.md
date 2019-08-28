@@ -6,7 +6,7 @@
 ### Method: 
 POST
 
-URL: apiNotification/AltaUsuario.php
+URL: php-firebase-onesignal/AltaUsuario.php
 
 ### JSON Recibido:
 ```json
